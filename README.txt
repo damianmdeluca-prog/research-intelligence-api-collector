@@ -45,15 +45,15 @@ Tables are created automatically by the pipeline on startup.
 
 ```yaml
 crossref:
-  mailto: "your_email@example.com"
+  mailto: "TU_MAILTO"
 openalex:
-  api_key: "your_openalex_api_key"
+  api_key: "TU_OPENALEX_API_KEY"
 postgres:
-  host: "localhost"
-  port: "5432"
-  dbname: "research_intelligence"
-  user: "your_user"
-  password: "your_password"
+  host: "TU_PG_HOST"
+  port: "TU_PG_PORT"
+  dbname: "TU_PG_DBNAME"
+  user: "TU_PG_USER"
+  password: "TU_PG_PASSWORD"
 search:
   max_results_per_query: 15
   terms_file: "input/search_terms.txt"
@@ -137,3 +137,4 @@ This project uses data from Crossref and OpenAlex. Crossref and OpenAlex are ind
 ## License
 
 MIT, Copyright (c) 2026 damianmdeluca-prog.
+
