@@ -1,0 +1,13 @@
+crossref:
+  mailto: "TU_MAILTO"
+openalex:
+  api_key: "TU_OPENALEX_API_KEY"
+postgres:
+  host: "TU_PG_HOST"
+  port: "TU_PG_PORT"
+  dbname: "TU_PG_DBNAME"
+  user: "TU_PG_USER"
+  password: "TU_PG_PASSWORD"
+search:
+  max_results_per_query: 15
+  terms_file: "input/search_terms.txt"
